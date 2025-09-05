@@ -52,3 +52,4 @@ if st.button("Predict House Price"):
     prediction = model.predict(input_data)[0]
     st.success(f"🏡 Estimated House Price: ₹ {prediction:,.2f}")
 
+

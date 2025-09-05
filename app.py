@@ -5,7 +5,7 @@ import pickle
 # ------------------------------
 # Load the trained model
 # ------------------------------
-with open("../linear_regression_model.pkl", "rb") as file:
+with open("linear_regression_model.pkl", "rb") as file:
     model = pickle.load(file)
 
 st.title("🏠 House Price Prediction App")
@@ -51,3 +51,4 @@ input_data = pd.DataFrame({
 if st.button("Predict House Price"):
     prediction = model.predict(input_data)[0]
     st.success(f"🏡 Estimated House Price: ₹ {prediction:,.2f}")
+
